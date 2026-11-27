@@ -168,10 +168,45 @@
           </tr>
         </table>
 
-        <div class="nota"><b>Você sabia?</b> Esta tabela é feita com as etiquetas <b>&lt;table&gt;</b>, <b>&lt;tr&gt;</b> (linha) e <b>&lt;td&gt;</b> (célula).</div>
+       <div class="nota">
+  <b>Você sabia?</b> Esta tabela é feita com as etiquetas <b>&lt;table&gt;</b>, <b>&lt;tr&gt;</b> (linha) e <b>&lt;td&gt;</b> (célula).
+</div>
+
+<img 
+  src="https://s2-ge.glbimg.com/sUTInqrHOlyg0N168yRbJgwuvOw%3D/3000x0/filters%3Aformat%28jpeg%29/https%3A/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bb03c80ec5/internal_photos/bs/2024/Q/H/Yi0NfySq6BbjiLrgymTQ/agenciacorinthians-foto-220563.jpg"
+  alt="Jogador do Corinthians cabisbaixo"
+  style="width:100%; margin-top:20px;"
+>
       </aside>
     </div>
   </div>
+   <script>
+    // Aqui o robô guarda o seu site do jeito que ele está agora.
+    let versaoGuardada = null;
+
+    // A tarefa do robô: buscar o site de novo e comparar.
+    async function conferir() {
+      try {
+        // Pede o site ao GitHub, sem usar a cópia velha do navegador.
+        const resposta = await fetch(location.pathname + '?robo=' + Date.now(), { cache: 'no-store' });
+        const versaoNova = await resposta.text();
+
+        if (versaoGuardada === null) {
+          versaoGuardada = versaoNova;   // primeira vez: só guarda
+        } else if (versaoNova !== versaoGuardada) {
+          location.reload();             // mudou: recarrega a página
+        }
+      } catch (erro) {
+        // Sem internet agora? Tudo bem: tenta de novo daqui a pouco.
+      }
+    }
+
+    // Só liga o robô quando o site está no ar (endereço com http).
+    if (location.protocol.startsWith('http')) {
+      conferir();
+      setInterval(conferir, 10000);    // 10000 milissegundos = 10 segundos
+    }
+  </script>
 </body>
 </html>
 ```
