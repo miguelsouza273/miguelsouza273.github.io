@@ -4,58 +4,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Gazeta do Intervalo</title>
+  <title>Gazeta do AMS</title>
   <style>
-    /* Animação das bolinhas */
-.bolinha {
-  display: inline-block;
-  width: 9px;
-  height: 9px;
-  border-radius: 50%;
-  margin-right: 7px;
-  animation: pular 0.7s infinite alternate ease-in-out;
-}
-
-@keyframes pular {
-  from {
-    transform: translateY(0);
-  }
-  to {
-    transform: translateY(-7px);
-  }
-}
-
-/* Cada time tem um atraso diferente */
-.time:nth-child(2) .bolinha { animation-delay: 0.15s; }
-.time:nth-child(3) .bolinha { animation-delay: 0.3s; }
-.time:nth-child(4) .bolinha { animation-delay: 0.45s; }
-.time:nth-child(5) .bolinha { animation-delay: 0.6s; }
-
-/* Escudos estilizados */
-.escudo {
-  display: inline-flex;
-  width: 27px;
-  height: 30px;
-  align-items: center;
-  justify-content: center;
-  margin-right: 7px;
-  font-family: Arial, sans-serif;
-  font-size: 10px;
-  font-weight: bold;
-  color: white;
-  clip-path: polygon(0 0, 100% 0, 90% 75%, 50% 100%, 10% 75%);
-}
-
-.corinthians { background: #222; }
-.gremio { background: #0876b9; }
-.mirassol { background: #eab308; color: #222; }
-.inter { background: #dc2626; }
-.remo { background: #0756a3; }
-
-.time {
-  display: flex;
-  align-items: center;
-}
     body {
       margin: 0;
       background: #f4f1ea;
@@ -87,12 +37,57 @@
     tr:first-child td { background: #fde68a; }
     .nota { margin-top: 28px; padding: 16px; background: #1a1a1a; color: #f4f1ea; font-family: Arial, sans-serif; }
     .nota b { color: #fde68a; }
+
+    /* Animação das bolinhas */
+    .bolinha {
+      display: inline-block;
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      margin-right: 7px;
+      animation: pular 0.7s infinite alternate ease-in-out;
+    }
+
+    @keyframes pular {
+      from { transform: translateY(0); }
+      to { transform: translateY(-7px); }
+    }
+
+    .time:nth-child(2) .bolinha { animation-delay: 0.15s; }
+    .time:nth-child(3) .bolinha { animation-delay: 0.3s; }
+    .time:nth-child(4) .bolinha { animation-delay: 0.45s; }
+    .time:nth-child(5) .bolinha { animation-delay: 0.6s; }
+
+    .escudo {
+      display: inline-flex;
+      width: 27px;
+      height: 30px;
+      align-items: center;
+      justify-content: center;
+      margin-right: 7px;
+      font-family: Arial, sans-serif;
+      font-size: 10px;
+      font-weight: bold;
+      color: white;
+      clip-path: polygon(0 0, 100% 0, 90% 75%, 50% 100%, 10% 75%);
+    }
+
+    .corinthians { background: #222; }
+    .gremio { background: #0876b9; }
+    .mirassol { background: #eab308; color: #222; }
+    .inter { background: #dc2626; }
+    .remo { background: #0756a3; }
+
+    .time {
+      display: flex;
+      align-items: center;
+    }
   </style>
 </head>
 <body>
   <div class="pagina">
     <header>
-      <h1>Gazeta de esportes AMS</h1>
+      <h1>Gazeta do AMS</h1>
     </header>
     <div class="faixa"><span>Edição nº 1</span><span>Um jornal inventado para a aula</span><span>Grátis</span></div>
 
@@ -101,71 +96,70 @@
         <h2><h1>Corinthians encara o Grêmio em confronto decisivo contra o rebaixamento</h1></h2>
         <p class="linha-fina">Fique com as noticias</p>
         <div class="colunas">
-        <p>O Corinthians vive um momento de muita pressão no Campeonato Brasileiro de 2026. Após uma campanha irregular, o time paulista continua ameaçado pelo rebaixamento e precisa de bons resultados para permanecer na Série A.</p>
+          <p>O Corinthians vive um momento de muita pressão no Campeonato Brasileiro de 2026. Após uma campanha irregular, o time paulista continua ameaçado pelo rebaixamento e precisa de bons resultados para permanecer na Série A.</p>
 
-<p>No próximo domingo, dia 29 de novembro, Corinthians e Grêmio se enfrentam na Neo Química Arena, às 18h30. A partida é considerada decisiva para as duas equipes, que estão na disputa para escapar da zona de rebaixamento.</p>
+          <p>No próximo domingo, dia 29 de novembro, Corinthians e Grêmio se enfrentam na Neo Química Arena, às 18h30. A partida é considerada decisiva para as duas equipes, que estão na disputa para escapar da zona de rebaixamento.</p>
 
-<p>O Corinthians chega ao confronto após empatar por 1 a 1 com o Atlético-MG, resultado que levou a equipe aos 41 pontos. Uma vitória contra o Grêmio pode garantir a permanência do Timão na primeira divisão, dependendo também dos resultados de outros adversários.</p>
+          <p>O Corinthians chega ao confronto após empatar por 1 a 1 com o Atlético-MG, resultado que levou a equipe aos 41 pontos. Uma vitória contra o Grêmio pode garantir a permanência do Timão na primeira divisão, dependendo também dos resultados de outros adversários.</p>
 
-<p>A expectativa é de um jogo bastante disputado, com muita pressão das torcidas. Para o Corinthians, vencer significa dar um passo enorme para continuar na elite do futebol brasileiro em 2027.</p>
+          <p>A expectativa é de um jogo bastante disputado, com muita pressão das torcidas. Para o Corinthians, vencer significa dar um passo enorme para continuar na elite do futebol brasileiro em 2027.</p>
         </div>
       </article>
 
       <aside>
-        <h3>⚽ Campeonato de botão</h3>
+        <h3>⚽ Brasileirão Série A</h3>
         <table>
-         <table>
-  <tr>
-    <th>Time</th>
-    <th class="pts">Pts</th>
-  </tr>
+          <tr>
+            <th>Time</th>
+            <th class="pts">Pts</th>
+          </tr>
 
-  <tr>
-    <td class="time">
-      <span class="bolinha" style="background:#222"></span>
-      <span class="escudo corinthians">COR</span>
-      Corinthians
-    </td>
-    <td class="pts">12</td>
-  </tr>
+          <tr>
+            <td class="time">
+              <span class="bolinha" style="background:#222"></span>
+              <span class="escudo corinthians">COR</span>
+              15- Corinthians
+            </td>
+            <td class="pts">41</td>
+          </tr>
 
-  <tr>
-    <td class="time">
-      <span class="bolinha" style="background:#0876b9"></span>
-      <span class="escudo gremio">GRE</span>
-      Grêmio
-    </td>
-    <td class="pts">10</td>
-  </tr>
+          <tr>
+            <td class="time">
+              <span class="bolinha" style="background:#0876b9"></span>
+              <span class="escudo gremio">GRE</span>
+              16- Grêmio
+            </td>
+            <td class="pts">41</td>
+          </tr>
 
-  <tr>
-    <td class="time">
-      <span class="bolinha" style="background:#eab308"></span>
-      <span class="escudo mirassol">MIR</span>
-      Mirassol
-    </td>
-    <td class="pts">7</td>
-  </tr>
+          <tr>
+            <td class="time">
+              <span class="bolinha" style="background:#eab308"></span>
+              <span class="escudo mirassol">MIR</span>
+              17- Mirassol
+            </td>
+            <td class="pts">41</td>
+          </tr>
 
-  <tr>
-    <td class="time">
-      <span class="bolinha" style="background:#dc2626"></span>
-      <span class="escudo inter">INT</span>
-      Internacional
-    </td>
-    <td class="pts">4</td>
-  </tr>
+          <tr>
+            <td class="time">
+              <span class="bolinha" style="background:#dc2626"></span>
+              <span class="escudo inter">INT</span>
+              18- Internacional
+            </td>
+            <td class="pts">38</td>
+          </tr>
 
-  <tr>
-    <td class="time">
-      <span class="bolinha" style="background:#0756a3"></span>
-      <span class="escudo remo">REM</span>
-      Remo
-    </td>
-    <td class="pts">1</td>
-  </tr>
-</table>
+          <tr>
+            <td class="time">
+              <span class="bolinha" style="background:#0756a3"></span>
+              <span class="escudo remo">REM</span>
+              19- Remo
+            </td>
+            <td class="pts">32</td>
+          </tr>
         </table>
+
         <div class="nota"><b>Você sabia?</b> Esta tabela é feita com as etiquetas <b>&lt;table&gt;</b>, <b>&lt;tr&gt;</b> (linha) e <b>&lt;td&gt;</b> (célula).</div>
       </aside>
     </div>
