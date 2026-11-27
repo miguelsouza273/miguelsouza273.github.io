@@ -1,10 +1,11 @@
+```html
 <!DOCTYPE html>
 <!-- Exemplo: jornal inventado, com colunas, manchete e tabela. Só HTML e CSS. -->
 <html lang="pt-BR">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Gazeta do AMS</title>
+  <title>Gazeta do Intervalo</title>
   <style>
     body {
       margin: 0;
@@ -82,12 +83,19 @@
       display: flex;
       align-items: center;
     }
+
+    /* Texto dos três últimos times em vermelho */
+    tr:nth-child(4) td.time,
+    tr:nth-child(5) td.time,
+    tr:nth-child(6) td.time {
+      color: red;
+    }
   </style>
 </head>
 <body>
   <div class="pagina">
     <header>
-      <h1>Gazeta do AMS</h1>
+      <h1>Gazeta do Intervalo</h1>
     </header>
     <div class="faixa"><span>Edição nº 1</span><span>Um jornal inventado para a aula</span><span>Grátis</span></div>
 
@@ -107,7 +115,7 @@
       </article>
 
       <aside>
-        <h3>⚽ Brasileirão Série A</h3>
+        <h3>⚽ Campeonato de botão</h3>
         <table>
           <tr>
             <th>Time</th>
@@ -166,3 +174,4 @@
   </div>
 </body>
 </html>
+```
