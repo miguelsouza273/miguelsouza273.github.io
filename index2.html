@@ -1,0 +1,276 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ingressos | Corinthians x Grêmio</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #f2f2f2;
+      color: #222;
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      background: #171717;
+      color: white;
+      padding: 22px;
+      text-align: center;
+      border-bottom: 4px solid #c51d25;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 28px;
+      letter-spacing: 1px;
+    }
+
+    .container {
+      max-width: 850px;
+      margin: 35px auto;
+      padding: 0 18px;
+    }
+
+    .jogo {
+      background: white;
+      padding: 30px 20px;
+      text-align: center;
+      border: 1px solid #ddd;
+    }
+
+    .jogo h2 {
+      font-size: 27px;
+      margin: 0 0 12px;
+    }
+
+    .detalhes {
+      color: #666;
+      font-size: 15px;
+      line-height: 1.8;
+    }
+
+    .times {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 35px;
+      margin: 30px 0;
+      flex-wrap: wrap;
+    }
+
+    .time {
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    .vs {
+      color: #c51d25;
+      font-size: 19px;
+      font-weight: bold;
+    }
+
+    .setores {
+      margin-top: 30px;
+    }
+
+    .setores h3 {
+      border-bottom: 2px solid #222;
+      padding-bottom: 12px;
+    }
+
+    .ingresso {
+      background: white;
+      border: 1px solid #ddd;
+      padding: 18px;
+      margin-bottom: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .ingresso h4 {
+      margin: 0 0 7px;
+      font-size: 17px;
+    }
+
+    .ingresso p {
+      margin: 0;
+      color: #777;
+      font-size: 13px;
+    }
+
+    .preco {
+      font-size: 19px;
+      font-weight: bold;
+      color: #222;
+    }
+
+    button {
+      background: #c51d25;
+      color: white;
+      border: none;
+      padding: 11px 18px;
+      cursor: pointer;
+      font-weight: bold;
+      border-radius: 3px;
+    }
+
+    button:hover {
+      background: #991b1b;
+    }
+
+    .aviso {
+      margin-top: 25px;
+      background: #fff;
+      border-left: 4px solid #c51d25;
+      padding: 15px;
+      color: #555;
+      font-size: 13px;
+    }
+
+    .voltar {
+      display: inline-block;
+      margin-top: 25px;
+      color: #222;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    footer {
+      background: #171717;
+      color: #aaa;
+      text-align: center;
+      padding: 20px;
+      margin-top: 45px;
+      font-size: 13px;
+    }
+
+    @media (max-width: 500px) {
+      .jogo h2 {
+        font-size: 22px;
+      }
+
+      .times {
+        gap: 15px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>INGRESSOS DO TIMÃO</h1>
+  </header>
+
+  <main class="container">
+
+    <section class="jogo">
+      <h2>Brasileirão 2026</h2>
+
+      <div class="detalhes">
+        Domingo, 29 de novembro de 2026<br>
+        18h30 | Neo Química Arena
+      </div>
+
+      <div class="times">
+        <div class="time">CORINTHIANS</div>
+        <div class="vs">X</div>
+        <div class="time">GRÊMIO</div>
+      </div>
+
+      <strong>Garanta seu lugar e apoie o Timão!</strong>
+    </section>
+
+    <section class="setores">
+      <h3>Escolha seu setor</h3>
+
+      <div class="ingresso">
+        <div>
+          <h4>Arquibancada Norte</h4>
+          <p>Entrada pelo portão Norte</p>
+        </div>
+        <div>
+          <span class="preco">R$ 60,00</span>
+          <button onclick="comprar('Arquibancada Norte')">
+            Selecionar
+          </button>
+        </div>
+      </div>
+
+      <div class="ingresso">
+        <div>
+          <h4>Arquibancada Sul</h4>
+          <p>Entrada pelo portão Sul</p>
+        </div>
+        <div>
+          <span class="preco">R$ 70,00</span>
+          <button onclick="comprar('Arquibancada Sul')">
+            Selecionar
+          </button>
+        </div>
+      </div>
+
+      <div class="ingresso">
+        <div>
+          <h4>Cadeira Lateral</h4>
+          <p>Visão lateral do campo</p>
+        </div>
+        <div>
+          <span class="preco">R$ 120,00</span>
+          <button onclick="comprar('Cadeira Lateral')">
+            Selecionar
+          </button>
+        </div>
+      </div>
+
+      <div class="ingresso">
+        <div>
+          <h4>Setor VIP</h4>
+          <p>Experiência especial no estádio</p>
+        </div>
+        <div>
+          <span class="preco">R$ 200,00</span>
+          <button onclick="comprar('Setor VIP')">
+            Selecionar
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <div class="aviso">
+      <strong>Atenção:</strong> página demonstrativa criada para
+      projeto escolar. Preços e disponibilidade fictícios.
+      Não realiza vendas ou pagamentos reais.
+    </div>
+
+    <a href="index.html" class="voltar">
+      ← Voltar para o jornal
+    </a>
+
+  </main>
+
+  <footer>
+    Projeto escolar | Ingressos do Timão
+  </footer>
+
+  <script>
+    function comprar(setor) {
+      alert(
+        "Você selecionou: " + setor +
+        "\n\nEsta é uma demonstração de compra."
+      );
+    }
+  </script>
+
+</body>
+</html>
